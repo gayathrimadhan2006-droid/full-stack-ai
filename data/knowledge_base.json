@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Project overview",
+    "keywords": ["project", "chatbot", "workflow", "full stack"],
+    "content": "This demo chatbot follows a full-stack flow: browser frontend sends a JSON REST request to Flask, Flask gets relevant Firestore context, Gemini generates a response, and Flask returns JSON to the browser."
+  },
+  {
+    "title": "Frontend",
+    "keywords": ["frontend", "html", "css", "javascript", "browser", "ui"],
+    "content": "The frontend is made with HTML, CSS, and JavaScript. JavaScript sends the user's message to POST /api/chat using fetch and renders the response in the chat area."
+  },
+  {
+    "title": "Backend",
+    "keywords": ["backend", "flask", "python", "api", "rest"],
+    "content": "The backend is a Python Flask server. It provides the page at / and the REST endpoint POST /api/chat. The backend keeps API keys on the server in the .env file."
+  },
+  {
+    "title": "Firestore",
+    "keywords": ["firestore", "firebase", "database", "context", "knowledge base"],
+    "content": "Firestore stores optional knowledge-base records. Before calling Gemini, Flask finds relevant records and adds them as context. A local JSON file is used automatically when Firestore is not configured."
+  },
+  {
+    "title": "Gemini",
+    "keywords": ["gemini", "google", "ai", "api key", "response"],
+    "content": "Gemini generates the chatbot reply. Create an API key in Google AI Studio and save it as GEMINI_API_KEY in .env. Never put the key in frontend JavaScript or upload it to GitHub."
+  }
+]

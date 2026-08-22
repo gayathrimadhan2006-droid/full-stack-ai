@@ -1,0 +1,21 @@
+FULL-STACK CHATBOT BEGINNER CHECKLIST
+
+[1] Install Python 3.10+
+[2] Extract this ZIP
+[3] Open a terminal in the project folder
+[4] Create and activate a virtual environment
+[5] Run: pip install -r requirements.txt
+[6] Copy .env.example to .env
+[7] Add GEMINI_API_KEY
+[8] Create Firebase/Firestore
+[9] Download the Firebase service account JSON
+[10] Put it in the project root as serviceAccountKey.json
+[11] Set FIREBASE_PROJECT_ID in .env
+[12] Run: python scripts/seed_firestore.py
+[13] Run: python app.py
+[14] Open: http://127.0.0.1:5000
+
+DO NOT upload:
+- .env
+- serviceAccountKey.json
+- real patient data
